@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário zika</title>
+    <link rel="stylesheet" href="./CSS/maquiagem.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <div id="corpo" style="justify-content: center;">
+
+        <form id="preenchimento">
+
+            <input class="botoes botoes-animação" type="text" id="nome" name="nome" pattern="[A-Za-zÀ-ÿ\s]+" title="Use apenas letras"
+                placeholder="Nome">
+
+            <input class="botoes botoes-animação" type="text" id="sobrenome" name="sobrenome" pattern="[A-Za-zÀ-ÿ\s]+"
+                title="Use apenas letras" placeholder="Sobrenome">
+
+
+            <input class="botoes botoes-animação" type="text" id="nomeuser" name="nomeuser" placeholder="Nome de Usuário">
+
+
+            <input class="botoes botoes-animação" type="email" id="email" name="email" placeholder="Email">
+
+
+            <input class="botoes botoes-animação" type="password" id="senha" name="senha" pattern=".{6,}" placeholder="Senha">
+
+
+            <input class="botoes botoes-animação" type="password" id="confirmação" name="confirmação" pattern=".{6,}"
+                placeholder="Confirmação de Senha">
+
+            <div id="checkbox">
+
+                <label for="termos" style="color: #c8c8d2;"> Eu li e concordei com os
+
+                    <a href="./termos.html" style="color: #c8c8d2;">
+                        termos
+                    </a>
+
+                </label>
+
+                <input type="checkbox" id="termos">
+
+            </div>
+
+            <button id="registro" type="submit">REGISTRAR</button>
+
+            <div id="cardsContainer"></div>
+
+
+        </form>
+
+
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./JS/bedrock.js"></script>
+</body>
+
+</html>
